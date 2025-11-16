@@ -1,4 +1,4 @@
-# 🚀 AI-Based Email Reply Generator – Microservices Project
+# 🚀 AI-powered health recommendation system – Microservices Project
 
 ---
 
